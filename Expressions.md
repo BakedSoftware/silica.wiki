@@ -1,5 +1,3 @@
-## Expressions
-
 Expressions are `data-*` attributes known to Silica. The value of the attribute is a semi-evald value. Values can be chained and can consist of functions and regular properties. A function will halt the execution of a chain.
 
 Example:
