@@ -21,9 +21,17 @@ These are expressions which bind to a user's actions.
 Actionable expressions will call the value specified which **must** be a function, **always** passing the element as the **first** argument to the function.
 If a model is specified it will be passed as the **second** argument.
 
+* `data-blur`
 * `data-click`
 * `data-dblclick`
-* `data-blur`
+* `data-mousedown`
+* `data-mouseenter` - doesn't bubble
+* `data-mouseleave` - doesn't bubble
+* `data-mousemove`
+* `data-mouseout` - bubbles
+* `data-mouseover` - bubbles
+* `data-mouseup`
+* `data-mousewheel`
 * `data-submit`
 
 ### Output
