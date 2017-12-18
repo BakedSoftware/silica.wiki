@@ -11,7 +11,6 @@ static get states() {
         constructor() {
           super();
           this.currentView = "/views/customers/index.html";
-          this.customerCreatedListener = "";
         }
 
         onEnter() {}
