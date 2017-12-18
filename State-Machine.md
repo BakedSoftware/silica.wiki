@@ -23,3 +23,6 @@ To transition to a state (this ex assumes your controller is a singleton):
 ```
     (new MyController()).transition("results");
 ```
+
+To get the current state:
+``` controller.currentState ```
