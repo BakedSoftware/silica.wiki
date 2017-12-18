@@ -25,4 +25,9 @@ To transition to a state (this ex assumes your controller is a singleton):
 ```
 
 To get the current state:
+
 ``` controller.currentState ```
+
+To call a function or get a property from the current state:
+
+```controller.handle("funcName|propertyName")```
