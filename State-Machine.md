@@ -31,3 +31,11 @@ To get the current state:
 To call a function or get a property from the current state:
 
 ```controller.handle("funcName|propertyName")```
+
+The parent controller is passed as the first argument of a state's onEnter, constructor, and onExit methods. To call a function on the state's parent controller:
+
+```
+onEnter(cntrl) {
+   cntrl.parentFunc()
+}
+```
