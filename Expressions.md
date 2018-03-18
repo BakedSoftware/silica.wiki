@@ -74,3 +74,9 @@ No filter:
 ```
 {{category.name}}
 ```
+
+Filters defined by mustache expression can also provide additional arguments to the filter function:
+
+```
+{{category.amount|currency:usd}}
+```
