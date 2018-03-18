@@ -2,7 +2,9 @@ Silica includes publish & subscribe events, allowing for easy communication acro
 
 Publish:
 
-`Silica.pub("Event_Name","event_data");`
+```
+Silica.pub("Event_Name","event_data");
+```
 
 Subscribe:
 
