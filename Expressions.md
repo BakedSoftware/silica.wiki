@@ -24,7 +24,7 @@ If a model is specified it will be passed as the **second** argument.
 * `data-blur`
 * `data-click`
 * `data-dblclick`
-* `data-load` - for <img> tag onload callback
+* `data-load` - for `<img>` tag onload callback
 * `data-mousedown`
 * `data-mouseenter` - doesn't bubble
 * `data-mouseleave` - doesn't bubble
