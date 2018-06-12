@@ -42,6 +42,7 @@ The properties specified can be functions, primitives, or objects.
 **DO NOT** include parenthesis of a function. Function properties are called with out any arguments and should be viewed as computable properties. A function will get called with its `this` context set to the object.
 
 * `data-class` - Set a css class to the returned value
+* `data-disabled` - Sets the enabled property for form elements
 * `data-show` - Toggles the css class _hidden_ based on truthiness
 * `data-if` - Removes the element from the DOM based on truthiness, `data-show`
   is preferable
