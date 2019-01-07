@@ -34,6 +34,10 @@ If a model is specified it will be passed as the **second** argument.
 * `data-mouseup`
 * `data-mousewheel`
 * `data-submit`
+* `data-touchcancel`
+* `data-touchend`
+* `data-touchmove`
+* `data-touchstart`
 
 ### Output
 
