@@ -23,6 +23,7 @@ If a model is specified it will be passed as the **second** argument.
 
 * `data-blur`
 * `data-click`
+* `data-clickoutside`
 * `data-dblclick`
 * `data-load` - for `<img>` tag onload callback
 * `data-mousedown`
